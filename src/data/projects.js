@@ -1,0 +1,28 @@
+// status: "Project" | "Ongoing" | "Concept". Add `github` / `demo` only when real URLs exist.
+export const categories = ["All", "Web Development", "AI & ML", "IoT", "Mobile"];
+export const projects = [
+  { id: 1, name: "Food Nutrition Balance Tracker", category: "AI & ML", status: "Project", emoji: "🥗",
+    description: "An AI-powered nutrition tracking application that analyzes food intake, calculates nutritional values, and provides personalized recommendations to support healthier eating habits.",
+    tech: ["Flutter", "Firebase", "AI/ML Model", "Nutrition API", "Dart"],
+    features: ["Food intake analysis", "Nutritional value calculation", "Personalized recommendations", "AI-powered nutrition tracking"],
+    github: "https://github.com/booviha33-sys/Food-nutrition-balance-tracker-python" },
+  { id: 2, name: "AI Desktop Companion", category: "AI & ML", status: "Project", emoji: "🤖",
+    description: "An intelligent desktop assistant that understands text and voice commands, identifies user intent, creates structured task plans, and supports safe task execution.",
+    tech: ["Python", "AI/ML", "NLP", "Speech Recognition"] },
+  { id: 3, name: "DairyGuard AI", category: "IoT", status: "Project", emoji: "🥛",
+    description: "An IoT-based milk quality monitoring solution using sensor technologies and MBRT-based analysis to support dairy quality assessment.",
+    tech: ["ESP32", "ESP32-CAM", "IoT", "pH Sensor", "Colour Sensor", "Temperature Sensor"],
+    github: "https://github.com/booviha33-sys/DairyGaurd_AI" },
+  { id: 4, name: "Vertex Docs", category: "Mobile", status: "Project", emoji: "📄",
+    description: "A mobile document management application with file management, PDF Studio, language settings, and profile functionality.",
+    tech: ["React Native", "Expo", "TypeScript"] },
+  { id: 5, name: "GridMind AI", category: "IoT", status: "Concept", emoji: "🏭",
+    description: "An AI-driven industrial intelligence platform concept for MSMEs integrating IoT, Digital Twin, and Edge AI.",
+    tech: ["AI", "IoT", "Digital Twin", "Edge AI"] },
+  { id: 6, name: "Movie Ticket Booking System", category: "Web Development", status: "Project", emoji: "🎬",
+    description: "A web development project focused on movie browsing and ticket booking functionality.",
+    tech: ["Web Development"] },
+  { id: 7, name: "Job Portal Application", category: "Web Development", status: "Concept", emoji: "💼",
+    description: "A web application concept for exploring job opportunities and interacting with job listings.",
+    tech: ["Web Development"] },
+];
