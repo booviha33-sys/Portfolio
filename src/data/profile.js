@@ -4,7 +4,7 @@ export const profile = {
   phone: "+91 9087682565",
   location: "Tiruppur, Tamil Nadu, India",
   github: "https://github.com/booviha33-sys",
-  linkedin: "https://www.linkedin.com/in/booviha-m-5260b7376",
+  linkedin: "https://www.linkedin.com/in/boovihamurugan/",
 };
 
 // Resume PDF stored in the /public folder
